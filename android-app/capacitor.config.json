@@ -1,0 +1,9 @@
+{
+  "appId": "io.github.swowanders.verba",
+  "appName": "Verba",
+  "webDir": "www",
+  "backgroundColor": "#0A0A0A",
+  "android": {
+    "allowMixedContent": false
+  }
+}
